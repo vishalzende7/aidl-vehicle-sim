@@ -23,4 +23,6 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "aidl-vehicle-sim"
-include(":app")
+include(":aidl-client")
+include(":aidl-service")
+include(":vehiclesim-aidl")
